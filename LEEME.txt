@@ -1,0 +1,36 @@
+GAMFA™ 2026/27 — WEB COMPLETA
+
+ARCHIVOS
+- index.html: página principal y contenido de GAMFA™.
+- styles.css: diseño y adaptación a móvil/tablet.
+- script.js: menú móvil.
+- img/: logotipos e imágenes.
+
+IMÁGENES INCLUIDAS
+- img/gamfa-logo.png: logotipo GAMFA™.
+- img/escudo-rayo.png: escudo Rayo Gabriela.
+- img/escudo-durum.png: escudo Durum Kebab C.F.
+
+LOGOTIPOS PENDIENTES
+- img/copa-gabriela-campeones.png
+- img/gran-copa-gabriela.png
+Los dos archivos originales de las copas no estaban disponibles para incluirlos. Cuando los tengas, colócalos en img con esos nombres exactos.
+
+PUBLICAR EN GITHUB PAGES
+1. Descomprime este ZIP en tu ordenador.
+2. Entra en el repositorio https://github.com/pekepan/GAMFA
+3. Pulsa Añadir archivo > Cargar archivos.
+4. Arrastra index.html, styles.css, script.js y la carpeta img completa.
+5. Confirma los cambios (Commit changes). Si GitHub pregunta, acepta reemplazar los archivos anteriores.
+6. Espera unos minutos y abre https://pekepan.github.io/GAMFA/
+
+VOTACIONES STRAWPOLL
+- Balón de Oro: https://strawpoll.com/r/fYak72bZ
+- Máximo Goleador: https://strawpoll.com/r/DoqbkJuH
+- Mejor Defensor: https://strawpoll.com/r/qUmkmg7d
+- Mejor Guardameta: https://strawpoll.com/r/oKz3W4df
+
+IMPORTANTE
+GitHub Pages publica una web estática. Las votaciones se realizan en StrawPoll. La clasificación, alineaciones y noticias deben actualizarse manualmente editando la web.
+Contacto WhatsApp: 711 592 393.
+Canal oficial: https://whatsapp.com/channel/0029VbDsxFzCBtxKEmjjpa33
